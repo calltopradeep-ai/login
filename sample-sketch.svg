@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<title id="title">Pencil sketch of a quiet lakeside landscape</title>
+<desc id="desc">A hand-drawn style graphite landscape with a tree, distant hills, birds and a small boat on a lake.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#faf9f5"/><stop offset="1" stop-color="#e9e7df"/></linearGradient>
+ <pattern id="grain" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".8" fill="#777" opacity=".14"/><circle cx="13" cy="12" r=".6" fill="#777" opacity=".12"/></pattern>
+</defs>
+<rect width="1000" height="560" fill="url(#paper)"/><rect width="1000" height="560" fill="url(#grain)"/>
+<g fill="none" stroke="#555" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="3" d="M0 315 Q160 305 300 320 T600 312 T1000 318"/>
+ <path stroke-width="2.4" d="M370 318 L520 145 L625 255 L730 118 L920 320 M510 157 L545 188 L574 172 L625 255 M730 132 L770 190 L800 170 L920 320"/>
+ <path stroke-width="1.3" d="M390 295 L520 145 L485 230 M625 255 L680 210 L730 118 L700 205 M730 118 L820 210 L860 240"/>
+ <path stroke-width="2.8" d="M0 330 Q140 350 275 333 Q390 320 520 340 Q680 360 820 334 Q900 322 1000 340"/>
+ <path stroke-width="2" d="M0 378 Q180 360 340 382 T680 380 T1000 376 M0 430 Q170 414 330 432 T670 430 T1000 425 M0 495 Q200 477 400 496 T800 493 T1000 488"/>
+ <!-- tree trunk and branches -->
+ <path stroke-width="8" d="M205 390 Q220 310 205 238 Q195 185 165 132 M207 275 Q260 226 278 166 M197 225 Q145 205 112 164 M214 310 Q270 290 310 245"/>
+ <path stroke-width="3" d="M165 132 Q140 100 120 88 M165 132 Q180 92 210 75 M278 166 Q300 130 330 120 M112 164 Q85 140 65 138 M310 245 Q345 220 360 190"/>
+ <!-- foliage -->
+ <path stroke-width="1.6" d="M65 138 Q65 88 110 70 Q135 25 177 61 Q215 22 250 70 Q296 57 313 105 Q357 116 330 158 Q350 195 305 211 Q280 250 238 220 Q190 250 165 211 Q112 228 97 185 Q54 181 65 138Z"/>
+ <path stroke-width="1.2" d="M80 135 Q145 105 210 75 M100 183 Q175 145 280 95 M165 210 Q210 150 313 105 M140 85 Q175 135 238 220 M250 70 Q240 130 305 211"/>
+ <!-- shore grass -->
+ <path stroke-width="2" d="M0 350 q20 -30 28 -3 q8 -36 18 -4 q16 -25 22 5 M260 350 q20 -34 24 -5 q12 -27 18 4 q15 -30 24 1 M780 348 q15 -26 20 -3 q13 -30 18 3 q18 -28 25 2"/>
+ <!-- boat -->
+ <path stroke-width="3.2" d="M565 385 Q650 420 745 383 Q700 450 610 427 Q580 410 565 385Z"/>
+ <path stroke-width="1.4" d="M575 397 Q655 422 733 395 M650 382 L650 345 M650 348 L695 382"/>
+ <!-- birds -->
+ <path stroke-width="3" d="M690 95 q20 -22 40 0 q20 -22 40 0 M805 135 q16 -17 32 0 q16 -17 32 0 M570 115 q13 -14 26 0 q13 -14 26 0"/>
+ <!-- water ripples -->
+ <path stroke-width="1.2" d="M510 455 q55 -10 105 0 M680 462 q45 -8 90 0 M350 405 q45 -8 85 0 M100 470 q45 -8 90 0 M820 420 q40 -8 80 0 M430 520 q70 -10 140 0"/>
+</g>
+<g fill="none" stroke="#888" stroke-width="1" opacity=".65">
+ <path d="M385 310 l20 -20 m-7 28 l22 -23 m80 -130 l20 -18 m-10 32 l18 -20 M740 155 l22 22 m-9 -35 l25 25"/>
+ <path d="M130 105 l20 -12 m-5 25 l24 -14 m36 5 l20 -14 m-90 75 l24 -12 m-10 24 l22 -12"/>
+</g>
+<text x="500" y="540" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#666" letter-spacing="4">A QUIET MOMENT BY THE LAKE</text>
+</svg>
